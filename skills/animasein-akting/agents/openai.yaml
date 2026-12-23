@@ -1,0 +1,14 @@
+interface:
+  display_name: Animasein • Gerak dan kamera
+  short_description: Rancang pose, ekspresi, gerak kamera, dan sambungan aksi
+  default_prompt: Gunakan $animasein-akting untuk menyusun pose kunci dan gerak kamera
+    setiap adegan Sein.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

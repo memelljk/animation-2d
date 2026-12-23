@@ -1,0 +1,14 @@
+interface:
+  display_name: Animasein
+  short_description: Buat trilogi Sein dari ide sampai video pendek
+  default_prompt: Gunakan $animasein untuk membuat cerita baru tiga episode lengkap
+    dengan storyboard dan deskripsi tiap platform.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

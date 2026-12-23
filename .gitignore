@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+E1/
+E2/
+E3/
+**/FINAL/
+**/audit/

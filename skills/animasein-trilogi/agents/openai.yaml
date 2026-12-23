@@ -1,0 +1,14 @@
+interface:
+  display_name: Animasein • Cerita tiga bagian
+  short_description: Rancang konflik, dialog, dan storyboard tiga video
+  default_prompt: Gunakan $animasein-trilogi untuk mengembangkan satu cerita sekolah
+    Sein menjadi tiga video TikTok yang nyambung.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
