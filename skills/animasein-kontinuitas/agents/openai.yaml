@@ -1,0 +1,14 @@
+interface:
+  display_name: Animasein • Kontinuitas dan QC
+  short_description: Periksa sambungan adegan, durasi, subtitle, dan video
+  default_prompt: Gunakan $animasein-kontinuitas untuk mengecek sambungan tiga bagian
+    Animasein dan mencatat koreksinya.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
